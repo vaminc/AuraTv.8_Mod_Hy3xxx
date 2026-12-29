@@ -80,7 +80,8 @@
             android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize|screenLayout|smallestScreenSize|uiMode|density|fontScale|layoutDirection|locale|colorMode|touchscreen|mcc|mnc">
             <!-- CVTE boards send Home (and boot) as COMMON_HOME; OPPO's TV firmware only promotes a
                  home that declares MODERN_HOME; Fire OS asks for its home as MAIN_HOME, which only
-                 Amazon's own answered. Never LAUNCHER here: the .Open alias gives that -->
+                 Amazon's own answered; the HY320 (Amlogic T950S) sends Home as HOME.JM.
+                 Never LAUNCHER here: the .Open alias gives that -->
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.HOME" />
@@ -88,6 +89,7 @@
                 <category android:name="android.intent.category.COMMON_HOME" />
                 <category android:name="com.heytap.tv.launcher.category.MODERN_HOME" />
                 <category android:name="fireos.intent.category.MAIN_HOME" />
+                <category android:name="android.intent.category.HOME.JM" />
             </intent-filter>
         </activity>
 

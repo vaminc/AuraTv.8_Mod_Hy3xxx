@@ -147,6 +147,6 @@ Aura makes a small blurred copy when a photograph arrives. Each pane samples tha
 - Weather comes from [Open-Meteo](https://open-meteo.com) (CC BY 4.0). [Inter](https://rsms.me/inter/) by Rasmus Andersson is licensed under the SIL Open Font License.
 - Thank you to [@ahmed-h-ayyad](https://github.com/ahmed-h-ayyad) for Input, MediaTek volume and TV input fixes, and [@sametlprsln](https://github.com/sametlprsln) for Turkish.
 
-Code © 2026 iravi · [MIT](../LICENSE). Images, footage and typography retain their own licenses.
+Original code © 2026 iravi · [MIT](../LICENSE-MIT-upstream). Fork changes © 2026 vaminc · [GPL-3.0](../LICENSE). Images, footage and typography retain their own licenses.
 
 [Back to Aura](../README.md#top)
